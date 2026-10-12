@@ -1,0 +1,12 @@
+# Local visual QA files
+preview-*.png
+.edge-*/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependency and build caches
+node_modules/
+dist/

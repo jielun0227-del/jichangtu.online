@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI 工具导航｜直接进入 ChatGPT、Claude、Gemini 等官网</title>
+  <meta name="description" content="本站 AI 工具导航，直接进入 ChatGPT、Claude、Gemini、Perplexity、DeepSeek、Grok、Cursor、Midjourney、Suno 等产品官网。">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .tool-filter{display:flex;gap:9px;flex-wrap:wrap;margin-top:32px}.tool-filter button{border:1px solid #303640;background:transparent;color:#aab0b8;border-radius:22px;padding:9px 15px;cursor:pointer}.tool-filter button.active,.tool-filter button:hover{background:#ff741f;border-color:#ff741f;color:#15100c;font-weight:800}.tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:50px 0 90px}.tool-card{display:flex;flex-direction:column;min-height:255px;border:1px solid #292e36;border-radius:17px;background:#12151a;padding:24px;transition:.25s}.tool-card:hover{transform:translateY(-4px);border-color:#4a515c}.tool-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:23px}.tool-logo{width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#ff741f,#ffaf73);color:#17100b;font-size:18px;font-weight:900}.tool-type{font:10px monospace;color:#7f8792;border:1px solid #303640;border-radius:14px;padding:4px 8px}.tool-card h2{font-size:24px;margin:0 0 9px}.tool-card p{color:#979ea8;font-size:13px;flex:1}.official-link{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #292e36;padding-top:15px;color:#ff873d;font-size:13px;font-weight:800}.official-link small{color:#6f7781;font-weight:500}.tool-card.hidden{display:none}@media(max-width:960px){.tools-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.tools-grid{grid-template-columns:1fr}.tool-card{min-height:230px}}
+  </style>
+</head>
+<body data-page="ai">
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero shell">
+      <span class="kicker">AI SOFTWARE / OFFICIAL LINKS</span>
+      <h1>AI 工具</h1>
+      <p>所有“进入官网”按钮都直接打开对应 AI 产品的官方网站，不经过第三方工具站或下载中转页。请在登录前再次核对浏览器地址栏域名。</p>
+      <div class="notice">安全提示：不要在仿冒网站输入账号、验证码或付款信息。桌面客户端请从产品官网或系统应用商店下载。</div>
+      <div class="tool-filter">
+        <button class="active" data-tool-filter="all">全部工具</button>
+        <button data-tool-filter="对话助手">对话助手</button>
+        <button data-tool-filter="搜索研究">搜索研究</button>
+        <button data-tool-filter="编程开发">编程开发</button>
+        <button data-tool-filter="图像设计">图像设计</button>
+        <button data-tool-filter="音频创作">音频创作</button>
+      </div>
+    </section>
+    <section class="shell">
+      <div class="tools-grid" id="toolsGrid">
+        <article class="tool-card" data-type="对话助手"><div class="tool-head"><span class="tool-logo">C</span><span class="tool-type">对话助手</span></div><h2>ChatGPT</h2><p>OpenAI 的通用 AI 助手，可用于写作、学习、分析、代码和文件处理。</p><a class="official-link" href="https://chatgpt.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>chatgpt.com</small></a></article>
+        <article class="tool-card" data-type="对话助手"><div class="tool-head"><span class="tool-logo">A</span><span class="tool-type">对话助手</span></div><h2>Claude</h2><p>Anthropic 的 AI 助手，适合长文本阅读、写作、推理与代码任务。</p><a class="official-link" href="https://claude.ai/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>claude.ai</small></a></article>
+        <article class="tool-card" data-type="对话助手"><div class="tool-head"><span class="tool-logo">G</span><span class="tool-type">对话助手</span></div><h2>Gemini</h2><p>Google 的 AI 助手，可配合 Google 生态完成信息整理与内容生成。</p><a class="official-link" href="https://gemini.google.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>gemini.google.com</small></a></article>
+        <article class="tool-card" data-type="对话助手"><div class="tool-head"><span class="tool-logo">D</span><span class="tool-type">对话助手</span></div><h2>DeepSeek</h2><p>提供通用对话、推理与代码能力的 AI 助手，可直接使用网页版。</p><a class="official-link" href="https://chat.deepseek.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>chat.deepseek.com</small></a></article>
+        <article class="tool-card" data-type="对话助手"><div class="tool-head"><span class="tool-logo">X</span><span class="tool-type">对话助手</span></div><h2>Grok</h2><p>xAI 推出的对话助手，支持信息查询、推理、写作与图像相关功能。</p><a class="official-link" href="https://grok.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>grok.com</small></a></article>
+        <article class="tool-card" data-type="对话助手"><div class="tool-head"><span class="tool-logo">M</span><span class="tool-type">对话助手</span></div><h2>Microsoft Copilot</h2><p>微软的 AI 助手，可用于搜索、写作、图片生成和 Microsoft 生态任务。</p><a class="official-link" href="https://copilot.microsoft.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>copilot.microsoft.com</small></a></article>
+        <article class="tool-card" data-type="搜索研究"><div class="tool-head"><span class="tool-logo">P</span><span class="tool-type">搜索研究</span></div><h2>Perplexity</h2><p>面向联网检索和资料研究的 AI 搜索工具，回答中可展示引用来源。</p><a class="official-link" href="https://www.perplexity.ai/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>perplexity.ai</small></a></article>
+        <article class="tool-card" data-type="搜索研究"><div class="tool-head"><span class="tool-logo">N</span><span class="tool-type">搜索研究</span></div><h2>NotebookLM</h2><p>Google 的资料研究工具，可围绕用户上传或指定的资料进行整理与问答。</p><a class="official-link" href="https://notebooklm.google.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>notebooklm.google.com</small></a></article>
+        <article class="tool-card" data-type="编程开发"><div class="tool-head"><span class="tool-logo">GH</span><span class="tool-type">编程开发</span></div><h2>GitHub Copilot</h2><p>GitHub 的 AI 编程助手，支持代码补全、解释、对话和开发工作流。</p><a class="official-link" href="https://github.com/features/copilot" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>github.com</small></a></article>
+        <article class="tool-card" data-type="编程开发"><div class="tool-head"><span class="tool-logo">⌁</span><span class="tool-type">编程开发</span></div><h2>Cursor</h2><p>面向代码库理解、代码编辑和 Agent 工作流的 AI 代码编辑器。</p><a class="official-link" href="https://cursor.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>cursor.com</small></a></article>
+        <article class="tool-card" data-type="编程开发"><div class="tool-head"><span class="tool-logo">R</span><span class="tool-type">编程开发</span></div><h2>Replit</h2><p>在线开发和部署平台，提供 AI 辅助编程与应用构建功能。</p><a class="official-link" href="https://replit.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>replit.com</small></a></article>
+        <article class="tool-card" data-type="图像设计"><div class="tool-head"><span class="tool-logo">MJ</span><span class="tool-type">图像设计</span></div><h2>Midjourney</h2><p>面向图像与视觉概念创作的生成式 AI 工具，可通过官方网页使用。</p><a class="official-link" href="https://www.midjourney.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>midjourney.com</small></a></article>
+        <article class="tool-card" data-type="图像设计"><div class="tool-head"><span class="tool-logo">CA</span><span class="tool-type">图像设计</span></div><h2>Canva Magic Studio</h2><p>Canva 集成的 AI 设计工具集合，覆盖图片、文案、演示和视觉编辑。</p><a class="official-link" href="https://www.canva.com/magic/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>canva.com</small></a></article>
+        <article class="tool-card" data-type="音频创作"><div class="tool-head"><span class="tool-logo">S</span><span class="tool-type">音频创作</span></div><h2>Suno</h2><p>AI 音乐生成与创作平台，可通过文字描述生成歌曲和音乐片段。</p><a class="official-link" href="https://suno.com/" target="_blank" rel="noopener"><span>进入官网 ↗</span><small>suno.com</small></a></article>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/app.js"></script>
+  <script>document.querySelectorAll('[data-tool-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tool-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('#toolsGrid .tool-card').forEach(c=>c.classList.toggle('hidden',b.dataset.toolFilter!=='all'&&c.dataset.type!==b.dataset.toolFilter))})</script>
+</body>
+</html>
