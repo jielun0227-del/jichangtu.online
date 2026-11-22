@@ -102,7 +102,8 @@ fs.writeFileSync(path.join(root,'reviews.html'),reviewsIndex,'utf8');
 const existing=[
  {slug:'articles/how-to-choose.html',keyword:'2026 机场怎么选',category:'综合选购',desc:'从线路、流量到付款周期建立完整方法。'},
  {slug:'articles/iepl-iplc.html',keyword:'IEPL、IPLC 与中转区别',category:'线路与协议',desc:'理解线路名词的真实含义和使用边界。'},
- {slug:'articles/avoid-risk.html',keyword:'机场购买风险',category:'综合选购',desc:'降低预付、客户端和订阅泄露风险。'}
+ {slug:'articles/avoid-risk.html',keyword:'机场购买风险',category:'综合选购',desc:'降低预付、客户端和订阅泄露风险。'},
+ {slug:'articles/streaming-emby.html',keyword:'流媒体与 Emby 机场盘点',category:'影音与社交',desc:'精选Netflix/Disney+全解锁、YouTube 4K秒开且附赠Emby影视库的流媒体机场。'}
 ];
 const allArticles=[...existing,...topics.map(t=>({slug:`guides/${t.slug}.html`,keyword:t.keyword,category:t.category,desc:t.angle}))];
 const cats=[...new Set(allArticles.map(a=>a.category))];

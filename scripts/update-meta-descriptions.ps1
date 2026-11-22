@@ -34,6 +34,7 @@ Update-MetaDesc (Join-Path $root "articles.html") "科学上网科普与网络�
 Update-MetaDesc (Join-Path $root "articles/how-to-choose.html") "2026科学上网与翻墙机场选购避坑指南：系统讲解如何根据自身需求判断月流量、节点线路类型、晚高峰稳定性、客户端兼容性与设备在线限制，全面剖析月付与年付风险，附新手购买前自检清单。"
 Update-MetaDesc (Join-Path $root "articles/iepl-iplc.html") "深度科普：一文通俗搞懂机场直连、普通中转、IEPL与IPLC专线的核心区别。详细对比各类线路的网络延迟、晚高峰抗波动能力、成本开销与适用场景，帮您识别商家的营销包装与宣传误区。"
 Update-MetaDesc (Join-Path $root "articles/avoid-risk.html") "翻墙机场购买防坑指南：全面揭露超低价长周期年付跑路陷阱、虚假专线宣传与客户端安全隐患。提供核验服务商运营历史、保护订阅隐私、售后退款保障及规避网络封锁风险的可操作性建议。"
+Update-MetaDesc (Join-Path $root "articles/streaming-emby.html") "2026精选流媒体机场与Emby机场盘点：支持YouTube 4K秒开、Netflix及Disney+全区原生IP解锁。深度解析专线高带宽、低抖动抗封锁优势与附赠Emby私人影视库福利，助您畅享4K原盘观影。"
 
 # 3. 机场测评 (reviews/*.html)
 $brands = @(
