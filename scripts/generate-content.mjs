@@ -103,7 +103,9 @@ const existing=[
  {slug:'articles/how-to-choose.html',keyword:'2026 机场怎么选',category:'综合选购',desc:'从线路、流量到付款周期建立完整方法。'},
  {slug:'articles/iepl-iplc.html',keyword:'IEPL、IPLC 与中转区别',category:'线路与协议',desc:'理解线路名词的真实含义和使用边界。'},
  {slug:'articles/avoid-risk.html',keyword:'机场购买风险',category:'综合选购',desc:'降低预付、客户端和订阅泄露风险。'},
- {slug:'articles/streaming-emby.html',keyword:'流媒体与 Emby 机场盘点',category:'影音与社交',desc:'精选Netflix/Disney+全解锁、YouTube 4K秒开且附赠Emby影视库的流媒体机场。'}
+ {slug:'articles/streaming-emby.html',keyword:'流媒体与 Emby 机场盘点',category:'影音与社交',desc:'精选Netflix/Disney+全解锁、YouTube 4K秒开且附赠Emby影视库的流媒体机场。'},
+ {slug:'articles/client-selection-guide.html',keyword:'全平台客户端横评与选型',category:'客户端教程',desc:'对比 Clash、Shadowrocket 与 Sing-box 特性，提供分流与配置建议。'},
+ {slug:'articles/monthly-vs-yearly-plans.html',keyword:'机场月付 vs 年付终极对比',category:'综合选购',desc:'全面剖析真实月付与超低价年付的风险收益比，拒绝跑路智商税。'}
 ];
 const allArticles=[...existing,...topics.map(t=>({slug:`guides/${t.slug}.html`,keyword:t.keyword,category:t.category,desc:t.angle}))];
 const cats=[...new Set(allArticles.map(a=>a.category))];

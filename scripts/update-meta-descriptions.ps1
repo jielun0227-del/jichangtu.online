@@ -29,12 +29,15 @@ Update-MetaDesc (Join-Path $root "privacy.html") "机场图鉴隐私政策条款
 Update-MetaDesc (Join-Path $root "ai-tools.html") "精选主流 AI 工具导航大全：收录 ChatGPT、Claude、Google Gemini、Perplexity、DeepSeek、Grok、Cursor、Midjourney、Suno 等热门大模型与生产力工具官方直达入口，提供网络环境要求与使用建议。"
 Update-MetaDesc (Join-Path $root "reviews.html") "机场测评合集：收录快狸、可信云、光年梯、边缘节点等16家主流机场深度独立测评报告。每篇涵盖真实月付套餐价格、流量配额、IEPL/IPLC线路延迟、自研客户端体验、最新优惠码及防坑建议。"
 Update-MetaDesc (Join-Path $root "articles.html") "科学上网科普与网络加速指南文库：系统收录VPN选购、翻墙机场原理、V2Ray与Trojan协议解析、IPLC专线剖析、流媒体解锁、AI工具访问，以及Windows/Mac/iOS/安卓客户端详细配置教程。"
+Update-MetaDesc (Join-Path $root "links.html") "机场图鉴友情链接与合作伙伴：汇聚逼哥机场、极客网络实验室、机场结果、机场优选、梯子指南、椰汁网络日志等优质网络科学上网与技术博客，提供高权重互链与行业信息交流。"
 
 # 2. articles 目录下的科普文章
 Update-MetaDesc (Join-Path $root "articles/how-to-choose.html") "2026科学上网与翻墙机场选购避坑指南：系统讲解如何根据自身需求判断月流量、节点线路类型、晚高峰稳定性、客户端兼容性与设备在线限制，全面剖析月付与年付风险，附新手购买前自检清单。"
 Update-MetaDesc (Join-Path $root "articles/iepl-iplc.html") "深度科普：一文通俗搞懂机场直连、普通中转、IEPL与IPLC专线的核心区别。详细对比各类线路的网络延迟、晚高峰抗波动能力、成本开销与适用场景，帮您识别商家的营销包装与宣传误区。"
 Update-MetaDesc (Join-Path $root "articles/avoid-risk.html") "翻墙机场购买防坑指南：全面揭露超低价长周期年付跑路陷阱、虚假专线宣传与客户端安全隐患。提供核验服务商运营历史、保护订阅隐私、售后退款保障及规避网络封锁风险的可操作性建议。"
 Update-MetaDesc (Join-Path $root "articles/streaming-emby.html") "2026精选流媒体机场与Emby机场盘点：支持YouTube 4K秒开、Netflix及Disney+全区原生IP解锁。深度解析专线高带宽、低抖动抗封锁优势与附赠Emby私人影视库福利，助您畅享4K原盘观影。"
+Update-MetaDesc (Join-Path $root "articles/client-selection-guide.html") "全平台科学上网客户端深度对比：详细评测 Windows、macOS、iOS 与 Android 平台上 Clash Verge、Shadowrocket小火箭、Sing-box 与 Loon 的易用性、分流规则、协议支持与资源占用，助您选出最适合的代理工具。"
+Update-MetaDesc (Join-Path $root "articles/monthly-vs-yearly-plans.html") "机场购买周期深度对比：全面剖析真实月付与超低价年付的风险收益比。从跑路概率、线路质量降级、退款难度与资金周转多维度对比，揭秘为何老玩家一律推荐月付试水，附安全订阅核心防坑法则。"
 
 # 3. 机场测评 (reviews/*.html)
 $brands = @(
