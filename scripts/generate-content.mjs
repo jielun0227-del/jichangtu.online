@@ -105,7 +105,9 @@ const existing=[
  {slug:'articles/avoid-risk.html',keyword:'机场购买风险',category:'综合选购',desc:'降低预付、客户端和订阅泄露风险。'},
  {slug:'articles/streaming-emby.html',keyword:'流媒体与 Emby 机场盘点',category:'影音与社交',desc:'精选Netflix/Disney+全解锁、YouTube 4K秒开且附赠Emby影视库的流媒体机场。'},
  {slug:'articles/client-selection-guide.html',keyword:'全平台客户端横评与选型',category:'客户端教程',desc:'对比 Clash、Shadowrocket 与 Sing-box 特性，提供分流与配置建议。'},
- {slug:'articles/monthly-vs-yearly-plans.html',keyword:'机场月付 vs 年付终极对比',category:'综合选购',desc:'全面剖析真实月付与超低价年付的风险收益比，拒绝跑路智商税。'}
+ {slug:'articles/monthly-vs-yearly-plans.html',keyword:'机场月付 vs 年付终极对比',category:'综合选购',desc:'全面剖析真实月付与超低价年付的风险收益比，拒绝跑路智商税。'},
+ {slug:'articles/dns-leak-and-ip-purity.html',keyword:'DNS 泄露与 IP 纯净度检测',category:'AI与开发',desc:'排查连上机场仍进不去 ChatGPT/Claude 与频繁验证码的根因与修复方案。'},
+ {slug:'articles/shared-vs-dedicated-ip.html',keyword:'共享节点 vs 独享住宅 IP 对比',category:'线路与协议',desc:'对比共享专线机场与独享原生住宅 IP 的成本、风控与跨境业务搭配方案。'}
 ];
 const allArticles=[...existing,...topics.map(t=>({slug:`guides/${t.slug}.html`,keyword:t.keyword,category:t.category,desc:t.angle}))];
 const cats=[...new Set(allArticles.map(a=>a.category))];

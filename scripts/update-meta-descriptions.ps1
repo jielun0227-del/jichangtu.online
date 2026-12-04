@@ -38,6 +38,8 @@ Update-MetaDesc (Join-Path $root "articles/avoid-risk.html") "翻墙机场购买
 Update-MetaDesc (Join-Path $root "articles/streaming-emby.html") "2026精选流媒体机场与Emby机场盘点：支持YouTube 4K秒开、Netflix及Disney+全区原生IP解锁。深度解析专线高带宽、低抖动抗封锁优势与附赠Emby私人影视库福利，助您畅享4K原盘观影。"
 Update-MetaDesc (Join-Path $root "articles/client-selection-guide.html") "全平台科学上网客户端深度对比：详细评测 Windows、macOS、iOS 与 Android 平台上 Clash Verge、Shadowrocket小火箭、Sing-box 与 Loon 的易用性、分流规则、协议支持与资源占用，助您选出最适合的代理工具。"
 Update-MetaDesc (Join-Path $root "articles/monthly-vs-yearly-plans.html") "机场购买周期深度对比：全面剖析真实月付与超低价年付的风险收益比。从跑路概率、线路质量降级、退款难度与资金周转多维度对比，揭秘为何老玩家一律推荐月付试水，附安全订阅核心防坑法则。"
+Update-MetaDesc (Join-Path $root "articles/dns-leak-and-ip-purity.html") "深度解析科学上网中的 DNS 泄露、WebRTC 泄露与 IP 纯净度检测方法。教你排查连上机场后仍无法访问 ChatGPT、Claude 封号、频繁出现谷歌人机验证的根因，附 Clash Fake-IP 与分流修复方案。"
+Update-MetaDesc (Join-Path $root "articles/shared-vs-dedicated-ip.html") "深度对比共享机场节点与独享原生住宅 IP 的成本、带宽、防风控能力与适用边界。详细分析日常翻墙、AI 办公、TikTok 养号与跨境电商运营如何搭配，避免花冤枉钱或因共享出口导致账号关联封禁。"
 
 # 3. 机场测评 (reviews/*.html)
 $brands = @(
